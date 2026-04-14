@@ -1,0 +1,91 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram id="erd_bai4_address" name="ERD_Bai_4_Dich_vu_Ship_Sach">
+    <mxGraphModel dx="1371" dy="877" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;" value="ERD (Chen) - Bài 4: Tối ưu kiến trúc cho Dịch vụ Giao sách tận nhà&#xa;Phương án chọn: tách ADDRESS thành thực thể riêng để tìm theo Quận dễ hơn" vertex="1">
+          <mxGeometry height="55" width="1160" x="220" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="students" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;fontStyle=1;" value="STUDENTS" vertex="1">
+          <mxGeometry height="80" width="200" x="240" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="address" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;fontStyle=1;" value="ADDRESS" vertex="1">
+          <mxGeometry height="80" width="200" x="920" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="has_address" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=14;fontStyle=1;" value="HAS ADDRESS" vertex="1">
+          <mxGeometry height="60" width="120" x="585" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="student_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=3;fontStyle=5;" value="student_id (PK)" vertex="1">
+          <mxGeometry height="55" width="170" x="230" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="full_name" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="full_name" vertex="1">
+          <mxGeometry height="50" width="120" x="90" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="phone" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="phone" vertex="1">
+          <mxGeometry height="50" width="110" x="250" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="address_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=3;fontStyle=5;" value="address_id (PK)" vertex="1">
+          <mxGeometry height="55" width="170" x="930" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="house_no" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="house_no" vertex="1">
+          <mxGeometry height="50" width="110" x="820" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="ward" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="ward" vertex="1">
+          <mxGeometry height="50" width="100" x="900" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="district" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=3;fontStyle=1;" value="district" vertex="1">
+          <mxGeometry height="50" width="110" x="1020" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="province" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="province" vertex="1">
+          <mxGeometry height="50" width="110" x="1140" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="students" style="endArrow=none;html=1;strokeWidth=2;" target="has_address">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="has_address" style="endArrow=none;html=1;strokeWidth=2;" target="address">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" parent="1" style="text;html=1;fontSize=14;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="30" x="500" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="1" style="text;html=1;fontSize=14;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="30" x="750" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" edge="1" parent="1" source="student_id" style="endArrow=none;html=1;strokeWidth=2;" target="students">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" edge="1" parent="1" source="full_name" style="endArrow=none;html=1;strokeWidth=2;" target="students">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" edge="1" parent="1" source="phone" style="endArrow=none;html=1;strokeWidth=2;" target="students">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" edge="1" parent="1" source="address_id" style="endArrow=none;html=1;strokeWidth=2;" target="address">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" edge="1" parent="1" source="house_no" style="endArrow=none;html=1;strokeWidth=2;" target="address">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" edge="1" parent="1" source="ward" style="endArrow=none;html=1;strokeWidth=2;" target="address">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a7" edge="1" parent="1" source="district" style="endArrow=none;html=1;strokeWidth=2;" target="address">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a8" edge="1" parent="1" source="province" style="endArrow=none;html=1;strokeWidth=2;" target="address">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" value="Cách 1: ADDRESS là thuộc tính tổng hợp của STUDENTS,&#xa;gồm các thuộc tính con: house_no, ward, district, province." vertex="1">
+          <mxGeometry height="90" width="380" x="70" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="note2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" value="Cách 2: ADDRESS là thực thể riêng, liên kết với STUDENTS.&#xa;Cách này thuận tiện hơn khi cần lọc, gom đơn hoặc truy vấn riêng theo district." vertex="1">
+          <mxGeometry height="90" width="410" x="500" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="note3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" value="Phương án chọn: Cách 2.&#xa;Vì shipper cần lọc sinh viên theo district (quận),&#xa;nên tách ADDRESS thành thực thể riêng sẽ rõ ràng và dễ xử lý hơn." vertex="1">
+          <mxGeometry height="90" width="420" x="960" y="560" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

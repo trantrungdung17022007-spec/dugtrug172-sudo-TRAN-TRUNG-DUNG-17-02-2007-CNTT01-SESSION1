@@ -1,0 +1,214 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram id="erd_bai5" name="ERD_Bai_5_E_Library">
+    <mxGraphModel dx="4084" dy="1471" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;" value="ERD (Chen) - Bài 5: Kiến trúc E-Library (Thư viện số)&#xa;Giữ lại REVIEWS khi USERS bị xóa khỏi hệ thống" vertex="1">
+          <mxGeometry height="55" width="1160" x="320" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="users" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;fontStyle=1;" value="USERS" vertex="1">
+          <mxGeometry height="80" width="190" x="70" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="resources" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;fontStyle=1;" value="RESOURCES" vertex="1">
+          <mxGeometry height="90" width="220" x="760" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="wallets" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;fontStyle=1;" value="WALLETS&#xa;(Lịch sử giao dịch ví)" vertex="1">
+          <mxGeometry height="90" width="230" x="70" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="reviews" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;fontStyle=1;" value="REVIEWS" vertex="1">
+          <mxGeometry height="90" width="210" x="1230" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="owns_wallet" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=14;fontStyle=1;" value="HAS" vertex="1">
+          <mxGeometry height="60" width="90" x="370" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="accesses" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=14;fontStyle=1;" value="ACCESSES / BUYS" vertex="1">
+          <mxGeometry height="60" width="130" x="460" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="written_on" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=14;fontStyle=1;" value="WRITES" vertex="1">
+          <mxGeometry height="60" width="90" x="1090" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="about_res" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=14;fontStyle=1;" value="ABOUT" vertex="1">
+          <mxGeometry height="60" width="90" x="1000" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="user_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=3;fontStyle=5;" value="user_id (PK)" vertex="1">
+          <mxGeometry height="55" width="160" x="-140" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="full_name" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="full_name" vertex="1">
+          <mxGeometry height="50" width="110" x="-290" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="user_type" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="user_type&#xa;(Student/Lecturer)" vertex="1">
+          <mxGeometry height="65" width="150" x="-270" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="email" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="email" vertex="1">
+          <mxGeometry height="50" width="100" x="135" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="status_user" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="account_status" vertex="1">
+          <mxGeometry height="50" width="130" x="350" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="resource_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=3;fontStyle=5;" value="resource_id (PK)" vertex="1">
+          <mxGeometry height="55" width="180" x="750" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="title_attr" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="title" vertex="1">
+          <mxGeometry height="50" width="90" x="540" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="resource_type" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="resource_type&#xa;(Physical / E-book / Article)" vertex="1">
+          <mxGeometry height="65" width="180" x="770" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="price" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="price" vertex="1">
+          <mxGeometry height="50" width="90" x="1220" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="author" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="author" vertex="1">
+          <mxGeometry height="50" width="100" x="980" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="wallet_txn_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=3;fontStyle=5;" value="wallet_txn_id (PK)" vertex="1">
+          <mxGeometry height="55" width="190" x="-140" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="txn_type" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="txn_type&#xa;(Top-up / Deduct)" vertex="1">
+          <mxGeometry height="65" width="150" x="350" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="amount" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="amount" vertex="1">
+          <mxGeometry height="50" width="100" x="80" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="txn_date" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="txn_date" vertex="1">
+          <mxGeometry height="50" width="110" x="200" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="wallet_note" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="note" vertex="1">
+          <mxGeometry height="50" width="90" x="320" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="review_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=3;fontStyle=5;" value="review_id (PK)" vertex="1">
+          <mxGeometry height="55" width="170" x="970" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="review_content" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="content" vertex="1">
+          <mxGeometry height="50" width="100" x="1450" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="rating" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="rating" vertex="1">
+          <mxGeometry height="50" width="90" x="1220" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="review_date" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="review_date" vertex="1">
+          <mxGeometry height="50" width="120" x="1330" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="display_name" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=3;fontStyle=1;" value="display_name_snapshot" vertex="1">
+          <mxGeometry height="65" width="170" x="1460" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="users" style="endArrow=none;html=1;strokeWidth=2;" target="owns_wallet">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="owns_wallet" style="endArrow=none;html=1;strokeWidth=2;" target="wallets">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="users" style="endArrow=none;html=1;strokeWidth=2;" target="accesses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="accesses" style="endArrow=none;html=1;strokeWidth=2;" target="resources">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="users" style="endArrow=none;html=1;strokeWidth=2;" target="written_on">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="written_on" style="endArrow=none;html=1;strokeWidth=2;" target="reviews">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="reviews" style="endArrow=none;html=1;strokeWidth=2;" target="about_res">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="about_res" style="endArrow=none;html=1;strokeWidth=2;" target="resources">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" parent="1" style="text;html=1;fontSize=14;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="30" x="220" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="1" style="text;html=1;fontSize=14;fontStyle=1;" value="N" vertex="1">
+          <mxGeometry height="20" width="30" x="430" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="text;html=1;fontSize=14;fontStyle=1;" value="N" vertex="1">
+          <mxGeometry height="20" width="30" x="360" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="text;html=1;fontSize=14;fontStyle=1;" value="N" vertex="1">
+          <mxGeometry height="20" width="30" x="670" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="text;html=1;fontSize=14;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="30" x="1010" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="1" style="text;html=1;fontSize=14;fontStyle=1;" value="N" vertex="1">
+          <mxGeometry height="20" width="30" x="1190" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" parent="1" style="text;html=1;fontSize=14;fontStyle=1;" value="N" vertex="1">
+          <mxGeometry height="20" width="30" x="1080" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" parent="1" style="text;html=1;fontSize=14;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="30" x="980" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" edge="1" parent="1" source="user_id" style="endArrow=none;html=1;strokeWidth=2;" target="users">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" edge="1" parent="1" source="full_name" style="endArrow=none;html=1;strokeWidth=2;" target="users">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" edge="1" parent="1" source="user_type" style="endArrow=none;html=1;strokeWidth=2;" target="users">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" edge="1" parent="1" source="email" style="endArrow=none;html=1;strokeWidth=2;" target="users">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" edge="1" parent="1" source="status_user" style="endArrow=none;html=1;strokeWidth=2;" target="users">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" edge="1" parent="1" source="resource_id" style="endArrow=none;html=1;strokeWidth=2;" target="resources">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a7" edge="1" parent="1" source="title_attr" style="endArrow=none;html=1;strokeWidth=2;" target="resources">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a8" edge="1" parent="1" source="resource_type" style="endArrow=none;html=1;strokeWidth=2;" target="resources">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a9" edge="1" parent="1" source="price" style="endArrow=none;html=1;strokeWidth=2;" target="resources">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a10" edge="1" parent="1" source="author" style="endArrow=none;html=1;strokeWidth=2;" target="resources">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a11" edge="1" parent="1" source="wallet_txn_id" style="endArrow=none;html=1;strokeWidth=2;" target="wallets">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a12" edge="1" parent="1" source="txn_type" style="endArrow=none;html=1;strokeWidth=2;" target="wallets">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a13" edge="1" parent="1" source="amount" style="endArrow=none;html=1;strokeWidth=2;" target="wallets">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a14" edge="1" parent="1" source="txn_date" style="endArrow=none;html=1;strokeWidth=2;" target="wallets">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a15" edge="1" parent="1" source="wallet_note" style="endArrow=none;html=1;strokeWidth=2;" target="wallets">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a16" edge="1" parent="1" source="review_id" style="endArrow=none;html=1;strokeWidth=2;" target="reviews">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a17" edge="1" parent="1" source="review_content" style="endArrow=none;html=1;strokeWidth=2;" target="reviews">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a18" edge="1" parent="1" source="rating" style="endArrow=none;html=1;strokeWidth=2;" target="reviews">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a19" edge="1" parent="1" source="review_date" style="endArrow=none;html=1;strokeWidth=2;" target="reviews">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a20" edge="1" parent="1" source="display_name" style="endArrow=none;html=1;strokeWidth=2;" target="reviews">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" value="Thiết kế tổng thể gồm 4 nhóm chính: USERS, RESOURCES, WALLETS và REVIEWS.&#xa;RESOURCES dùng chung cho sách giấy, e-book và bài báo khoa học thông qua thuộc tính resource_type." vertex="1">
+          <mxGeometry height="95" width="470" x="90" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="note2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" value="Xử lý ngoại lệ: REVIEW là thực thể riêng, không phải thuộc tính phụ của USERS.&#xa;Khi xóa USERS, hệ thống vẫn giữ bản ghi REVIEW.&#xa;Có thể ẩn tên thật và dùng display_name_snapshot hoặc hiển thị &quot;Người dùng ẩn danh&quot;." vertex="1">
+          <mxGeometry height="95" width="540" x="620" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="note3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" value="Lợi ích: nội dung bình luận vẫn còn để tham khảo,&#xa;nhưng không cần giữ tài khoản người dùng đang hoạt động trong hệ thống." vertex="1">
+          <mxGeometry height="80" width="360" x="1210" y="930" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

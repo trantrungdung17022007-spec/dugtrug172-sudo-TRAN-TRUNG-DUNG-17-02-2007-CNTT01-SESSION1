@@ -1,0 +1,91 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram id="erd_authors_books" name="ERD_Bai_1_Toi_uu_AUTHORS_BOOKS">
+    <mxGraphModel dx="1713" dy="1073" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;" value="ERD (Chen) - Tối ưu hóa mô hình AUTHORS và BOOKS&#xa;AUTHORS phải là THỰC THỂ, không phải thuộc tính của BOOKS" vertex="1">
+          <mxGeometry height="50" width="1000" x="300" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="books" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=16;fontStyle=1;" value="BOOKS" vertex="1">
+          <mxGeometry height="70" width="170" x="240" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="authors" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fontSize=16;fontStyle=1;" value="AUTHORS" vertex="1">
+          <mxGeometry height="70" width="180" x="880" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="writes" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=14;fontStyle=1;" value="WRITES" vertex="1">
+          <mxGeometry height="60" width="100" x="575" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="book_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontStyle=1;" value="book_id (PK)" vertex="1">
+          <mxGeometry height="50" width="150" x="220" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="book_title" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="title" vertex="1">
+          <mxGeometry height="50" width="110" x="90" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="book_year" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="publish_year" vertex="1">
+          <mxGeometry height="50" width="140" x="210" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="book_genre" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="genre" vertex="1">
+          <mxGeometry height="50" width="110" x="360" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="author_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontStyle=1;" value="author_id (PK)" vertex="1">
+          <mxGeometry height="50" width="160" x="885" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="author_name" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="author_name" vertex="1">
+          <mxGeometry height="50" width="140" x="1080" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="birth_year" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="birth_year" vertex="1">
+          <mxGeometry height="50" width="130" x="850" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="bio" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" value="biography" vertex="1">
+          <mxGeometry height="50" width="120" x="1000" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="books" style="endArrow=none;html=1;strokeWidth=2;" target="writes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="writes" style="endArrow=none;html=1;strokeWidth=2;" target="authors">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" parent="1" style="text;html=1;fontSize=14;fontStyle=1;" value="N" vertex="1">
+          <mxGeometry height="20" width="30" x="490" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="1" style="text;html=1;fontSize=14;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="30" x="750" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" edge="1" parent="1" source="book_id" style="endArrow=none;html=1;strokeWidth=2;" target="books">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" edge="1" parent="1" source="book_title" style="endArrow=none;html=1;strokeWidth=2;" target="books">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" edge="1" parent="1" source="book_year" style="endArrow=none;html=1;strokeWidth=2;" target="books">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" edge="1" parent="1" source="book_genre" style="endArrow=none;html=1;strokeWidth=2;" target="books">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" edge="1" parent="1" source="author_id" style="endArrow=none;html=1;strokeWidth=2;" target="authors">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" edge="1" parent="1" source="author_name" style="endArrow=none;html=1;strokeWidth=2;" target="authors">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a7" edge="1" parent="1" source="birth_year" style="endArrow=none;html=1;strokeWidth=2;" target="authors">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a8" edge="1" parent="1" source="bio" style="endArrow=none;html=1;strokeWidth=2;" target="authors">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" value="Sai lầm cũ: để AUTHORS là thuộc tính của BOOKS sẽ làm lặp lại&#xa;tên tác giả, năm sinh, tiểu sử ở mọi cuốn sách của cùng một người.&#xa;Điều này gây dư thừa dữ liệu và khó cập nhật." vertex="1">
+          <mxGeometry height="110" width="420" x="160" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="note2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" value="Thiết kế đúng: AUTHORS là thực thể riêng để lưu một lần các thông tin của tác giả.&#xa;Khi cần xem năm sinh, tiểu sử, hay các sách khác của tác giả, hệ thống chỉ việc truy vấn từ AUTHORS." vertex="1">
+          <mxGeometry height="110" width="430" x="650" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="note3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" value="Quan hệ phù hợp với đề bài cơ bản:&#xa;Một AUTHOR có thể viết nhiều BOOKS.&#xa;Mỗi BOOKS gắn với một AUTHOR.&#xa;=&gt; AUTHORS (1) - (N) BOOKS" vertex="1">
+          <mxGeometry height="100" width="300" x="1120" y="520" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
